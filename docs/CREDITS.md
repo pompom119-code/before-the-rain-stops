@@ -7,6 +7,7 @@
 - 十首遊戲樂曲包含四首結局曲，以專案程式的振盪器、泛音、濾波、包絡與空間殘響合成。沒有取樣其他錄音或引用現有歌曲。樂譜與合成程式在 soundtrack.py。
 - 降雨、雷、海、腳步、衣料、心跳、呼吸、滑門、鐘聲、收音機、鋼琴、電流等均為原創程序合成音。來源為 soundtrack.py 、field-sounds.py 與 footsteps.py。七種腳下材質、金屬櫃門與兩種鞋音搭配現場計算的立體殘響。室內回應由程式生成，未取樣外部空間錄音。
 - roomtones.py 合成雨棚、車流、通風扇、飲水機、錄音機、排水溝、水管和低頻電流八種循環聲。遊戲把聲音定位在實體物件上，讓門和牆改變傳到耳邊的頻率。列車的聲源隨車廂移動。
+- mechanisms.py 以合成器製作黃銅轉輪、解鎖、零錢抽屜、皮墊按鍵、蓋戳、繼電器、三段試音與直立琴的十八個單音。分機的雙音由 Web Audio 直接合成。音樂教室的音符也出現在地下室的錄音裡。同一套工具合成了電扇斷電和回轉、鐵櫃拉柄的回彈、保健室椅腳在磨石子地上滑動，以及鉛筆在複寫紙上的筆觸。
 - 球場的穿網聲和三種單次彈跳聲由 court-sounds.py 合成。遊戲依照球的位置、速度與地面碰撞安排發聲。
 - 聲音地圖的二十二段錄音共五分四十四秒，包含十七次校園收音、四段紙鶴記憶和一件館藏作品。tapes.py 將專案音效和合成的飛鳥、雨滴、鐵框、車輪、浪花等聲音編排成立體聲。未使用外部錄音。
 - 四段校園廣播使用自行撰寫的普通話台詞。announcements.py 手工標註拼音，經 ONNX Runtime 離線合成、變更取樣率、限制頻寬、加入廣播失真及殘響。僅發佈輸出的錄音。語音採用 [Piper 的超文中文語音](https://huggingface.co/rhasspy/piper-voices/tree/main/zh/zh_CN/chaowen/medium)，版本 zh_CN-chaowen-medium，中文資料集採 [CC0](https://github.com/OHF-Voice/voice-datasets)。此版本的基礎模型 hifi_tts_92 涉及下列署名，詳見 [Piper 商業使用清單](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md)。
@@ -16,6 +17,8 @@
 ## 影像與模型
 
 Blender 原始模型和場景程式由本專案製作。選單、天際線、照片與紙本物件使用九幅由 OpenAI 影像工具生成的靜態美術。 場景中的天候、海浪、移動、追逐、人物、門、列車、物品檢視與尾聲由遊戲引擎即時繪製。
+
+四組書櫃的書脊、合作社的十六款包裝和所有標價由本專案設計，品牌與校名均屬虛構。印刷圖稿由 bindings.cjs 和 wrappers.cjs 配合下列字型繪製。
 
 下列 PBR 材質來自 [Poly Haven](https://polyhaven.com/license)，採 [CC0](https://creativecommons.org/publicdomain/zero/1.0/)。以一千像素等級的色彩、粗糙度、OpenGL 法線貼圖搭配程序調色和遊戲燈光。
 

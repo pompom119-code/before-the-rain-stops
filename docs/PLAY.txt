@@ -1,5 +1,5 @@
 雨停以前　Before the Rain Stops
-繁體中文　·　English　　0.9.2  Playtest
+繁體中文　·　English　　0.9.3  Playtest
 
 Windows 10 / 11 x64
 先把整個 ZIP 解壓縮。開啟資料夾內的 BeforeTheRainStops.exe。
@@ -29,8 +29,18 @@ C　蹲下　　　　　　E 或空白鍵　互動或躲藏　　 F　手電筒
 B 或 Tab　書包　　 J　手記　　 M　地圖　　　 H　提示
 Esc 或 P　暫停　　 F5　快速存檔　　　　　　　 F8　顯示或隱藏介面
 F11　桌面版全螢幕切換
+
+校刊相機　V 舉起或收起，E 拍照，R 或滾輪變焦，B 檢視底片。
+手把用方向鍵左舉起或收起，方向鍵下變焦，A 拍照，Y 看底片。
+觸控可以從書包的「校刊相機」開始。題名出現時拍下，即收進校刊末頁。
+可以自由取景，照片最多 36 張。每頁收齊三張即可匯出完整一頁。
+照片只存在這台裝置的本機相簿，與進度分開。可選單張放大、匯出或刪除。
+不會存取裝置的相機。拍照與否不影響結局。
 檢視物件時可拖曳旋轉。R 翻面，Z 放大或還原。滾輪或加減鍵調整大小。
 檢視照片時按一下可放大，再按一下或按 Esc 還原。
+可以在鎖身上直接轉動轉輪，在電話或鋼琴上按鍵，也可以直接用數字鍵輸入。
+調頻器可拖曳指針或滾動旋鈕。混音台直接推動滑桿，捲盤可以拖動或逐秒調整。
+解題時可查手記，離開手記後會回到之前的進度。關閉整個謎題則從頭開始。
 
 每次重要進度都會存檔。暫停選單提供三個手動欄位，另有一個快速欄位。
 進度、成就和結局存在使用中的瀏覽器或桌面版本機。請勿清除網站資料。
@@ -63,6 +73,17 @@ Use B for the bag, J for records, M for the map and H for hints.
 Esc pauses. F5 quicksaves. F8 toggles the HUD. F11 toggles fullscreen.
 When inspecting a prop, drag to rotate. Press R to turn it over and Z to enlarge.
 The wheel and +/- keys adjust the scale. Click a photo to enlarge or restore it.
+Spin the wheels, play a key, use a phone button or type the digits directly.
+Drag the tuning needle, faders and reels. Scroll over the dial for fine control.
+Checking the journal preserves your work. Closing a puzzle resets the controls.
+Press V to raise or lower the camera. R or the mouse wheel changes lenses.
+E takes the shot. B opens the film roll. Touch players can start from the bag.
+On a pad use D-pad Left for camera, Down for zoom, A to shoot and Y for film.
+Look for the subject name. Three pictures complete a page for export.
+The roll holds 36 shots on this device, separately from progress. Enlarge,
+export or delete individual photos. Taking photos is optional. It uses the
+game renderer only. The device camera is never accessed.
+
 Saved games are local to each browser and desktop installation.
 To move a run, choose Pause → Load game → Export save and pick a slot.
 On the other device choose Import save on the title screen or the load menu.

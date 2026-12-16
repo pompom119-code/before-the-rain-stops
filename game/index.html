@@ -10,8 +10,8 @@
 <title>雨停以前　Before the Rain Stops</title>
 <link rel="icon" href="icon.svg">
 <link rel="preload" href="assets/art/corridor.webp" as="image">
-<link rel="preload" href="assets/fonts/brush.woff2?v=67f1425633a984" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=72edab35a7e63c">
+<link rel="preload" href="assets/fonts/brush.woff2?v=ec12c7c62af499" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=e20f6c3f3b3c0a">
 </head>
 <body data-mode="title">
 <main id="frame">
@@ -29,6 +29,13 @@
    <div id="helpbar"></div>
    <div id="breath"><div></div></div>
    <div id="chips"></div>
+   <div id="finder" hidden>
+    <div id="gate"><div id="gateFocus"></div><div class="shutter"></div>
+     <div class="gateTop"><span id="gateLabel"></span><span>04 06 18</span><b id="gateCount"></b></div>
+     <div class="gateFoot"><span id="gateSubject"></span><i>− 2　1　◆　1　2 +</i></div>
+     <div id="gateHelp"></div>
+    </div>
+   </div>
    <div id="touch"><div id="walk"><i></i></div><div id="touchActions"></div></div>
  </div>
  <div id="overlay"></div>
@@ -40,7 +47,7 @@
 <script type="module">
 const key='qingchuan.boot.retry'
 try{
-  await import('./play.js?v=72edab35a7e63c')
+  await import('./play.js?v=e20f6c3f3b3c0a')
   try{sessionStorage.removeItem(key)}catch{}
 }catch(error){
   console.error(error)
