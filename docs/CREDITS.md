@@ -1,0 +1,36 @@
+# 雨停以前　製作與素材紀錄
+
+《雨停以前》是原創單人遊戲，使用 Codex 協作開發。青川高中、人物與事件均屬虛構。本清單同時適用於網頁、桌面版與宣傳片。
+
+## 錄音與配樂
+
+- 十首遊戲樂曲包含四首結局曲，以專案程式的振盪器、泛音、濾波、包絡與空間殘響合成。沒有取樣其他錄音或引用現有歌曲。樂譜與合成程式在 soundtrack.py。
+- 降雨、雷、海、腳步、衣料、心跳、呼吸、滑門、鐘聲、收音機、鋼琴、電流等均為原創程序合成音。來源為 soundtrack.py 與 field-sounds.py。
+- 四段校園廣播使用自行撰寫的普通話台詞。announcements.py 手工標註拼音，經 ONNX Runtime 離線合成、變更取樣率、限制頻寬、加入廣播失真及殘響。僅發佈輸出的錄音。語音採用 [Piper 的超文中文語音](https://huggingface.co/rhasspy/piper-voices/tree/main/zh/zh_CN/chaowen/medium)，版本 zh_CN-chaowen-medium，中文資料集採 [CC0](https://github.com/OHF-Voice/voice-datasets)。此版本的基礎模型 hifi_tts_92 涉及下列署名，詳見 [Piper 商業使用清單](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md)。
+- Speech synthesis training credit for pa1–pa4 and the trailer. [Hi-Fi Multi-Speaker English TTS Dataset](https://www.openslr.org/109/), Evelina Bakhturina, Vitaly Lavrukhin, Boris Ginsburg and Yang Zhang (2021). Reader 92, Cori Samuel. [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The dataset was used upstream to train the base voice. The Mandarin model was fine-tuned on Chaowen. The resulting audio was synthesized, filtered and mixed for a fictional school PA. No endorsement is implied.
+- 再發佈遊戲或預告時，請保留廣播署名與授權連結。原創樂曲、音效與台詞皆為本作製作，沒有使用需要按次付費的音效庫。
+
+## 影像與模型
+
+Blender 原始模型和場景程式由本專案製作。選單、天際線、照片與紙本物件使用九幅由 OpenAI 影像工具生成的靜態美術。 場景中的天候、海浪、移動、追逐、人物、門、列車、物品檢視與尾聲由遊戲引擎即時繪製。
+
+下列 PBR 材質來自 [Poly Haven](https://polyhaven.com/license)，採 [CC0](https://creativecommons.org/publicdomain/zero/1.0/)。以一千像素等級的色彩、粗糙度、OpenGL 法線貼圖搭配程序調色和遊戲燈光。
+
+- [terrazzo_tiles](https://polyhaven.com/a/terrazzo_tiles)
+- [worn_cracked_plaster](https://polyhaven.com/a/worn_cracked_plaster)
+- [wood_table_worn](https://polyhaven.com/a/wood_table_worn)
+- [dirty_tiles](https://polyhaven.com/a/dirty_tiles)
+- [concrete_floor_worn_02](https://polyhaven.com/a/concrete_floor_worn_02)
+- [concrete_wall_007](https://polyhaven.com/a/concrete_wall_007)
+- [square_tiled_wall](https://polyhaven.com/a/square_tiled_wall)
+- [asphalt_02](https://polyhaven.com/a/asphalt_02)
+- [green_metal_rust](https://polyhaven.com/a/green_metal_rust)
+- [dark_wood](https://polyhaven.com/a/dark_wood)
+- [painted_plaster_wall](https://polyhaven.com/a/painted_plaster_wall)
+- [forest_ground_04](https://polyhaven.com/a/forest_ground_04)
+
+## 字體及程式
+
+- [Noto Serif TC](../game/assets/fonts/notoseriftc-OFL.txt)、[LXGW WenKai TC](../game/assets/fonts/lxgwwenkaitc-OFL.txt)、[Ma Shan Zheng](../game/assets/fonts/mashanzheng-OFL.txt) 均為 SIL Open Font License 1.1。取自 [Google Fonts](https://github.com/google/fonts/tree/main/ofl)，依專案需要保留字元並轉為 WOFF2。授權原文附於遊戲內。
+- Three.js r180 與其擴充模組採 [MIT 授權](../game/vendor/THREE-LICENSE.txt)。Windows 版隨附 [Electron](https://github.com/electron/electron/releases/tag/v45.7.0) 的 LICENSE 與 LICENSES.chromium.html。Steam 平台選配整合採用 [steamworks.js](https://github.com/ceifa/steamworks.js) 0.4.0，獨立版未包入 Steamworks 執行檔。
+- 其餘原創內容未另外授予再發行或商業轉售授權。第三方作品仍按各自授權條款使用。

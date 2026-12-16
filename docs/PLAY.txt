@@ -1,0 +1,54 @@
+雨停以前　Before the Rain Stops
+繁體中文　·　English　　0.9  Playtest
+
+Windows 10 / 11 x64
+先把整個 ZIP 解壓縮。開啟資料夾內的 BeforeTheRainStops.exe。
+請保留同一層的資料夾、授權檔與動態連結程式庫。遊戲可離線執行。
+此測試版未做商業程式碼簽章。若來源或檔案雜湊有疑問，可以先開網頁版。
+https://pompom119-code.github.io/before-the-rain-stops/game/
+
+民國九十三年六月十八日。青川高中二年七班的林予安回到雨中的校園。
+晚間七點，校慶廣播將自動播出。留意每件物品的署名，也聽聽被剪掉的七秒。
+
+本作包含霸凌、密閉空間、突然出現的人影、閃光與追逐。建議先調整音量。
+遊戲設定可以關閉閃光和動態模糊、降低晃動，並開啟字幕與輔助解謎。
+
+第一步
+按開始新遊戲。讀完章節引言，面向校門旁桌上的微光按 E。
+讀完警衛的便條，選「記入手記」。由走廊往前走，警衛室就在左手邊。
+上下樓可用教學樓兩端的樓梯。校門旁有西側樓梯。
+收音任務只使用遊戲內音訊。看訊號表，對準目標按一次 E 並維持方向。
+
+操作
+W A S D　移動　　　滑鼠或方向鍵　環視　　　 Shift　奔跑
+C　蹲下　　　　　　E 或空白鍵　互動或躲藏　　 F　手電筒
+B 或 Tab　書包　　 J　手記　　 M　地圖　　　 H　提示
+Esc 或 P　暫停　　 F5　快速存檔　　　　　　　 F8　顯示或隱藏介面
+F11　桌面版全螢幕切換
+
+每次重要進度都會存檔。暫停選單提供三個手動欄位，另有一個快速欄位。
+進度、成就和結局存在使用中的瀏覽器或桌面版本機。請勿清除網站資料。
+追逐時先衝過轉角，關上門或對著鐵櫃按 E。等聽不見腳步再出來。
+
+English
+Extract the entire archive. Launch BeforeTheRainStops.exe. Keep its sibling files
+and directories together. This is an unsigned offline Windows x64 test build.
+Choose English in the upper-right corner of the title screen.
+The game contains bullying, confinement, sudden apparitions and flashing light.
+Adjust the audio, flash and camera settings before you start.
+
+Use WASD to walk, the mouse to look, Shift to run, C to crouch and F for light.
+Face the note at the gate and press E. Record it. The guard room is on the left.
+Use E to inspect items, slide doors and hide in lockers. Hold your aim for
+field recordings. The game does not use your microphone.
+Use B for the bag, J for records, M for the map and H for hints.
+Esc pauses. F5 quicksaves. F8 toggles the HUD. F11 toggles fullscreen.
+Local saves are separate between browsers and the desktop application.
+
+Controls for a standard gamepad
+Left stick moves. Right stick looks. RB runs. A interacts. B crouches.
+X toggles the torch. Y opens the bag. View opens the map. Menu pauses.
+D-pad Up asks for a hint. In menus use A to select and B to go back.
+
+Third-party attribution and the original sound credits are in CREDITS.md.
+https://github.com/pompom119-code/before-the-rain-stops/blob/main/docs/CREDITS.md

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070e10">
+<meta name="description" content="《雨停以前》第一人稱 3D 校園心理恐怖解謎遊戲。民國九十三年的雨夜，一捲校園廣播帶少了七秒。">
+<meta property="og:title" content="雨停以前 · Before the Rain Stops">
+<meta property="og:image" content="https://pompom119-code.github.io/before-the-rain-stops/game/assets/art/corridor.webp">
+<title>雨停以前　Before the Rain Stops</title>
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="assets/art/corridor.webp" as="image">
+<link rel="preload" href="assets/fonts/brush.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=bcb358620db16d">
+</head>
+<body data-mode="title">
+<main id="frame">
+ <canvas id="world" tabindex="-1" aria-label="青川高中"></canvas>
+ <div id="cover"></div>
+ <div id="grain"></div>
+ <div id="veil"></div>
+ <div id="hud" hidden>
+   <div id="status"></div>
+   <div id="receiver" hidden><small>CH. 02　/　MONO</small><strong></strong><div><i></i></div><b></b></div>
+   <div id="reticle"><i></i></div>
+   <div id="prompt"></div>
+   <div id="hideMask"></div>
+   <div id="caption"></div>
+   <div id="helpbar"></div>
+   <div id="breath"><div></div></div>
+   <div id="chips"></div>
+   <div id="touch"><div id="walk"><i></i></div><div id="touchActions"></div></div>
+ </div>
+ <div id="overlay"></div>
+ <div id="toast" role="status"></div>
+ <div id="badge" role="status"></div>
+ <div id="ink"></div>
+ <svg height="0" width="0" style="position:absolute"><filter id="ragged"><feTurbulence type="fractalNoise" baseFrequency=".35" numOctaves="3" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1.9" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+</main>
+<script type="module">
+const key='qingchuan.boot.retry'
+try{
+  await import('./play.js?v=bcb358620db16d')
+  try{sessionStorage.removeItem(key)}catch{}
+}catch(error){
+  console.error(error)
+  let retry=false
+  try{
+    if(!sessionStorage.getItem(key)){
+      sessionStorage.setItem(key,'1')
+      retry=true
+    }
+  }catch{}
+  if(retry)setTimeout(()=>location.reload(),750)
+  const area=document.getElementById('overlay')
+  area.innerHTML='<section class="intro"><h2>雨停以前</h2><p>連線中斷，請確認網路後重新載入。<br>Connection interrupted. Check your connection and reload.</p><button class="btn primary">重新載入　Reload</button></section>'
+  area.querySelector('button').onclick=()=>location.reload()
+}
+</script>
+</body></html>

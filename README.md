@@ -1,0 +1,36 @@
+# 雨停以前　Before the Rain Stops
+
+[進入遊戲　Play in browser](https://pompom119-code.github.io/before-the-rain-stops/game/)　·　[下載與版本](https://github.com/pompom119-code/before-the-rain-stops/releases)　·　[操作手冊](docs/PLAY.txt)　·　[製作與授權](docs/CREDITS.md)
+
+![青川高中，放學後的操場。遊戲引擎實拍](docs/courtyard.jpg)
+
+民國九十三年六月十八日，傍晚六點十二分。
+
+二年七班的林予安回學校取一捲母帶。七點，校慶廣播就會自動開始。全班都記得那陣笑聲，卻沒有兩個人記得笑聲以前發生了什麼。
+
+故事發生在虛構的臺北縣立青川高中。第一人稱、單人、環境解謎、繁體中文及英文。建議戴耳機遊玩。內容涉及霸凌、密閉空間、突發聲響、追逐和閃光，可調整閃光、鏡頭晃動、字幕及難度。
+
+## 一捲少了七秒的錄音帶
+
+| 章節 | 時間 | 追查方向 |
+| --- | --- | --- |
+| 一　點名以後 | 18:12 | 從警衛室的失物登記簿，找回社團的收音機。 |
+| 二　借來的聲音 | 18:26 | 翻查借閱紀錄，追溯午間節目裡的聲音。 |
+| 三　空白七秒 | 18:39 | 在舊校舍重組時間線，辨認站在門邊的人。 |
+| 四　雨停以前 | 18:52 | 在廣播開始之前，決定如何處理母帶。 |
+
+![二年七班實景](docs/classroom.jpg)
+
+四章共 48 段調查，分布在校門操場、行政大樓、東教學樓、圖書大樓、地下室與頂樓。帶著收音機找聲音、洗照片、操作類比器材，找出彼此矛盾的證詞。可以拾獲 28 件校園拾遺及四隻紙鶴。四個分支結局各有即時演出的尾聲，解鎖後可從收藏重看。
+
+**第一次遊玩**　面向桌上的微光按 `E`，讀完便條選「記入手記」。按 `M` 看地圖，`H` 查看分段提示。若瀏覽器擋住滑鼠鎖定，可在畫面上拖曳，或用方向鍵環視。以 `Esc` 暫停後可以存入另一個欄位。請保留瀏覽器網站資料。
+
+**測試版本**　0.9。設計以首次探索約 4 至 6 小時為目標，尚待盲測。各裝置幀率取決於顯示卡及解析度。Windows x64 獨立版使用 Electron，尚需 Windows 10 和 11 實機驗收。十四項成就先記在本機，Steam 連線需發行方的正式 App ID 及後台設定。
+
+## Play in English
+
+June 18, 2004. You came back to school for a master tape. At seven, the anniversary programme will air. Everyone remembers the laughter. Seven seconds have gone missing.
+
+[Start the game](https://pompom119-code.github.io/before-the-rain-stops/game/) and select **English** at the top right. Use WASD and the mouse, E to interact, F for the torch, Shift to run and C to crouch. Press M for the map, B for belongings and H for progressive hints. Your first clue is the guard’s note on the desk. See the [bilingual controls](docs/PLAY.txt) for gamepad bindings and accessibility options.
+
+
