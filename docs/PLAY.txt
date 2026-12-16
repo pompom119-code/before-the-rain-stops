@@ -1,5 +1,5 @@
 雨停以前　Before the Rain Stops
-繁體中文　·　English　　0.9.1  Playtest
+繁體中文　·　English　　0.9.2  Playtest
 
 Windows 10 / 11 x64
 先把整個 ZIP 解壓縮。開啟資料夾內的 BeforeTheRainStops.exe。
@@ -17,7 +17,11 @@ https://pompom119-code.github.io/before-the-rain-stops/game/
 按開始新遊戲。讀完章節引言，面向校門旁桌上的微光按 E。
 讀完警衛的便條，選「記入手記」。由走廊往前走，警衛室就在左手邊。
 上下樓可用教學樓兩端的樓梯。校門旁有西側樓梯。
-收音任務只使用遊戲內音訊。看訊號表，對準目標按一次 E 並維持方向。
+收音任務只使用遊戲內音訊。轉身觀察指針，綠燈亮起或畫面出現「訊號穩定」時，
+按一次 E，維持方向直到紅色錄音燈熄滅。關掉手電筒時一樣能收音。
+打開書包的「聲音地圖」可播放本輪錄音。主畫面「收藏紀錄」會保留歷次發現。
+播放器裡按空白鍵暫停，左右鍵跳轉五秒，或拖曳聲波圖。字幕按鈕可單獨切換。
+校園時鐘依調查進度推進。可以放心閱讀，花時間推理不會錯過結局。
 
 操作
 W A S D　移動　　　滑鼠或方向鍵　環視　　　 Shift　奔跑
@@ -48,7 +52,13 @@ Adjust the audio, flash and camera settings before you start.
 Use WASD to walk, the mouse to look, Shift to run, C to crouch and F for light.
 Face the note at the gate and press E. Record it. The guard room is on the left.
 Use E to inspect items, slide doors and hide in lockers. Hold your aim for
-field recordings. The game does not use your microphone.
+field recordings. Follow the needle. Press E once at the green light or the
+LOCKED prompt and hold your aim until the red lamp goes out. The receiver
+works with your torch off. The game does not use your microphone.
+Open Sound map in your satchel to listen again. The title screen collection
+keeps recordings across runs. Press Space to pause, use Left/Right to skip
+five seconds, drag the waveform to seek, or toggle captions on the deck.
+The school clock advances as you investigate. Take your time reading.
 Use B for the bag, J for records, M for the map and H for hints.
 Esc pauses. F5 quicksaves. F8 toggles the HUD. F11 toggles fullscreen.
 When inspecting a prop, drag to rotate. Press R to turn it over and Z to enlarge.

@@ -6,6 +6,9 @@
 
 - 十首遊戲樂曲包含四首結局曲，以專案程式的振盪器、泛音、濾波、包絡與空間殘響合成。沒有取樣其他錄音或引用現有歌曲。樂譜與合成程式在 soundtrack.py。
 - 降雨、雷、海、腳步、衣料、心跳、呼吸、滑門、鐘聲、收音機、鋼琴、電流等均為原創程序合成音。來源為 soundtrack.py 、field-sounds.py 與 footsteps.py。七種腳下材質、金屬櫃門與兩種鞋音搭配現場計算的立體殘響。室內回應由程式生成，未取樣外部空間錄音。
+- roomtones.py 合成雨棚、車流、通風扇、飲水機、錄音機、排水溝、水管和低頻電流八種循環聲。遊戲把聲音定位在實體物件上，讓門和牆改變傳到耳邊的頻率。列車的聲源隨車廂移動。
+- 球場的穿網聲和三種單次彈跳聲由 court-sounds.py 合成。遊戲依照球的位置、速度與地面碰撞安排發聲。
+- 聲音地圖的二十二段錄音共五分四十四秒，包含十七次校園收音、四段紙鶴記憶和一件館藏作品。tapes.py 將專案音效和合成的飛鳥、雨滴、鐵框、車輪、浪花等聲音編排成立體聲。未使用外部錄音。
 - 四段校園廣播使用自行撰寫的普通話台詞。announcements.py 手工標註拼音，經 ONNX Runtime 離線合成、變更取樣率、限制頻寬、加入廣播失真及殘響。僅發佈輸出的錄音。語音採用 [Piper 的超文中文語音](https://huggingface.co/rhasspy/piper-voices/tree/main/zh/zh_CN/chaowen/medium)，版本 zh_CN-chaowen-medium，中文資料集採 [CC0](https://github.com/OHF-Voice/voice-datasets)。此版本的基礎模型 hifi_tts_92 涉及下列署名，詳見 [Piper 商業使用清單](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md)。
 - Speech synthesis training credit for pa1–pa4 and the trailer. [Hi-Fi Multi-Speaker English TTS Dataset](https://www.openslr.org/109/), Evelina Bakhturina, Vitaly Lavrukhin, Boris Ginsburg and Yang Zhang (2021). Reader 92, Cori Samuel. [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The dataset was used upstream to train the base voice. The Mandarin model was fine-tuned on Chaowen. The resulting audio was synthesized, filtered and mixed for a fictional school PA. No endorsement is implied.
 - 再發佈遊戲或預告時，請保留廣播署名與授權連結。原創樂曲、音效與台詞皆為本作製作，沒有使用需要按次付費的音效庫。

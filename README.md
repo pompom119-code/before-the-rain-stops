@@ -23,14 +23,16 @@
 
 四章共 48 段調查，分布在校門操場、行政大樓、東教學樓、圖書大樓、地下室與頂樓。帶著收音機找聲音、洗照片、操作類比器材，找出彼此矛盾的證詞。可以拾獲 28 件校園拾遺及四隻紙鶴。四個分支結局各有即時演出的尾聲，解鎖後可從收藏重看。
 
+[**聲音地圖**](docs/sound-map.jpg)　找回的聲音可以在書包裡倒帶重聽。某些差異只有戴起耳機、把錄音拉回同一秒才容易聽出。每卷都有同步字幕。校園的鐘隨調查推進，你有時間把一頁讀完。
+
 **第一次遊玩**　面向桌上的微光按 `E`，讀完便條選「記入手記」。按 `M` 看地圖，`H` 查看分段提示。若瀏覽器擋住滑鼠鎖定，可在畫面上拖曳，或用方向鍵環視。以 `Esc` 暫停後可以存入另一個欄位。檢視時按 `R` 翻面，`Z` 放大。換電腦時可以從「讀取存檔」匯出進度檔，在新裝置選擇「匯入存檔」。
 
-**網頁測試版本**　0.9.1。設計以首次探索約 4 至 6 小時為目標，尚待盲測。各裝置幀率取決於顯示卡及解析度。Windows x64 獨立版使用 Electron，尚需 Windows 10 和 11 實機驗收。十四項成就先記在本機，Steam 連線需發行方的正式 App ID 及後台設定。
+**網頁測試版本**　0.9.2。設計以首次探索約 4 至 6 小時為目標，尚待盲測。各裝置幀率取決於顯示卡及解析度。Windows x64 獨立版使用 Electron，尚需 Windows 10 和 11 實機驗收。十四項成就先記在本機，Steam 連線需發行方的正式 App ID 及後台設定。
 
 ## Play in English
 
 June 18, 2004. You came back to school for a master tape. At seven, the anniversary programme will air. Everyone remembers the laughter. Seven seconds have gone missing.
 
-[Start the game](https://pompom119-code.github.io/before-the-rain-stops/game/) and select **English** at the top right. Use WASD and the mouse, E to interact, F for the torch, Shift to run and C to crouch. Press M for the map, B for belongings and H for progressive hints. Your first clue is the guard’s note on the desk. See the [bilingual controls](docs/PLAY.txt) for gamepad bindings and accessibility options.
+[Start the game](https://pompom119-code.github.io/before-the-rain-stops/game/) and select **English** at the top right. Use WASD and the mouse, E to interact, F for the torch, Shift to run and C to crouch. Press M for the map, B for belongings and H for progressive hints. Your first clue is the guard’s note on the desk. Open Sound map in the satchel to replay your field recordings with timed captions. See the [bilingual controls](docs/PLAY.txt) for gamepad bindings and accessibility options.
 
 
