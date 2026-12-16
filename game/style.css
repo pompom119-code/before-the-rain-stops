@@ -1,6 +1,6 @@
 @font-face{font-family:Brush;src:url(assets/fonts/brush.woff2?v=ec12c7c62af499) format('woff2');font-display:swap}
-@font-face{font-family:Ming;src:url(assets/fonts/serif.woff2?v=eaae48b7442986) format('woff2');font-display:swap}
-@font-face{font-family:Kai;src:url(assets/fonts/kai.woff2?v=1938f4a7565097) format('woff2');font-display:swap}
+@font-face{font-family:Ming;src:url(assets/fonts/serif.woff2?v=57514586037cd5) format('woff2');font-display:swap}
+@font-face{font-family:Kai;src:url(assets/fonts/kai.woff2?v=06ed5e23b661de) format('woff2');font-display:swap}
 :root{
  --white:#e6e4d8;--fog:#9baaa6;--line:#9bafa737;--red:#c3493d;--gold:#cfbc91;
  --serif:Ming,'Songti TC','PMingLiu','Times New Roman',serif;--ink:Kai,'Kaiti TC',serif;
@@ -817,3 +817,47 @@ button .paperFrame{background:#dcd5bd;color:#232623;box-shadow:inset 0 0 22px #6
  .paperFrame small{margin-top:.84em}
  .paperFrame b{font-size:15px}
 }
+
+/* Route 27. The paper is lit in WebGL. The three selector labels are
+   kept outside its texture so a player can zoom text and use a gamepad. */
+.panel.slipCase{width:min(875px,90vw);gap:clamp(10px,1.73vh,20px)}
+.slipTable{display:grid;place-items:center;min-width:0;background:radial-gradient(ellipse at center,#94826519 0%,transparent 71%)}
+#busSlip{display:block;max-width:100%;width:min(100%,91vh);height:auto;cursor:pointer;filter:drop-shadow(0 1.35vh 1.1vh #0008)}
+#slipRolls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(5px,.81vw,15px)}
+.slipRoll{border:1px solid #849d904a;display:grid;text-align:left;background:#6c948409;position:relative;align-items:center;align-content:center;padding:8px 13px;gap:5px;min-height:57px}
+.slipRoll:hover,.slipRoll.dialFocus{background:#bfd0ba14;border-color:#c2be9e96}
+.slipRoll small{font:clamp(10px,.84vw,15px)/1.31 var(--sans);letter-spacing:.081em}
+.slipRoll strong{font:clamp(14px,1.22vw,23px)/1.3 var(--serif);padding-right:16px;overflow-wrap:anywhere}
+.slipRoll span{position:absolute;right:.61em;top:40%;font:17px var(--sans);color:var(--gold)}
+#slipLine{margin:0;min-height:3.5em;color:#c3ceca;font:clamp(15px,1.17vw,22px)/1.79 var(--serif);white-space:pre-line}
+.slipCase .actions{margin-top:0}
+.routeStamp{display:flex;align-items:center;color:#d5c6a6;padding:1.15rem 0;border-block:1px dashed #92886f6e;gap:clamp(11px,1.71vw,30px)}
+.routeStamp span{display:grid;place-items:center;flex-shrink:0;font:27px Georgia,serif;width:2em;height:2em;border:1px solid;border-radius:50%}
+.routeStamp strong{font:clamp(16px,1.55vw,25px)/1.72 var(--serif)}
+.routeStamp i{margin-left:auto;font:17px var(--mono)}
+@media (max-height:640px) and (min-width:741px){
+ .panel.slipCase{width:min(865px,91vw);display:grid;grid-template-columns:minmax(0,1.24fr) minmax(0,1fr);column-gap:22px}
+ .slipCase .head,.slipCase .actions{grid-column:1/-1}
+ .slipTable{grid-column:1;grid-row:2/4}
+ #slipLine,#slipRolls{grid-column:2}
+ .slipRoll{padding:7px;align-content:start}
+ .slipRoll strong{font-size:13px;padding-right:6px}
+ .slipRoll span{display:none}
+}
+@media(max-width:610px){
+ .slipRoll{padding-inline:6px}.slipRoll span{display:none}.slipRoll strong{padding:0;font-size:14px}
+ .slipCase .btn{font-size:14px;padding:.59em .93em}
+ .slipCase .actions{gap:7px}
+ .routeStamp{gap:.7em;flex-wrap:wrap}.routeStamp span{font-size:21px}
+ .routeStamp i{font-size:14px}
+}
+
+.ridePanel{max-width:min(94vw,43rem)}
+.ridePanel .row b{line-height:1.62;white-space:normal}
+.memoryPage{font:400 clamp(17px,2.19vh,23px)/1.9 Kai,Ming,serif;white-space:pre-line;padding:1.13em 1.27em;letter-spacing:.026em;background:linear-gradient(155deg,#d6c59c11,transparent),#0b1414a6;color:#e5d8b8;border-left:2px solid #b79256;margin:1em auto 1.27em}
+:lang(en) .memoryPage{font-family:Georgia,Ming,serif;line-height:1.68}
+@media(max-height:510px){.memoryPage{font-size:16px;line-height:1.53;padding:.71em .88em;margin:.6em auto}}
+
+body[data-ride] #prompt{top:69%;filter:drop-shadow(0 1px 5px #030910)}
+body[data-ride] #prompt:not(:empty){padding:5px 11px;background:linear-gradient(90deg,transparent,#0b161ecc 18% 82%,transparent)}
+@media(hover:none),(max-height:510px){body[data-ride] #prompt{top:62%}}

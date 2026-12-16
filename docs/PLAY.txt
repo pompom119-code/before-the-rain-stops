@@ -1,5 +1,5 @@
 雨停以前　Before the Rain Stops
-繁體中文　·　English　　0.9.3  Playtest
+繁體中文　·　English　　0.9.4  Playtest
 
 Windows 10 / 11 x64
 先把整個 ZIP 解壓縮。開啟資料夾內的 BeforeTheRainStops.exe。
@@ -29,6 +29,10 @@ C　蹲下　　　　　　E 或空白鍵　互動或躲藏　　 F　手電筒
 B 或 Tab　書包　　 J　手記　　 M　地圖　　　 H　提示
 Esc 或 P　暫停　　 F5　快速存檔　　　　　　　 F8　顯示或隱藏介面
 F11　桌面版全螢幕切換
+
+靠窗的空位　校門有一張 27 路公車班次表。取得警衛室的學生票後，按 B 查看車票。
+攤開翻到背面，核對上車站、時間和下車站。回校門看鐵門柱上的班次表。
+車內沿走道前進。按 H 查手記，Esc 可回校門。調查進度會保留，不影響結局。
 
 校刊相機　V 舉起或收起，E 拍照，R 或滾輪變焦，B 檢視底片。
 手把用方向鍵左舉起或收起，方向鍵下變焦，A 拍照，Y 看底片。
@@ -83,6 +87,10 @@ Look for the subject name. Three pictures complete a page for export.
 The roll holds 36 shots on this device, separately from progress. Enlarge,
 export or delete individual photos. Taking photos is optional. It uses the
 game renderer only. The device camera is never accessed.
+
+The Window Seat is optional. Find the guard room ticket. Open the bag
+and read both sides, then check the Route 27 timetable at the gate.
+Press H for the journal on board. Pause to leave and save your place.
 
 Saved games are local to each browser and desktop installation.
 To move a run, choose Pause → Load game → Export save and pick a slot.
