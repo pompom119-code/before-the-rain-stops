@@ -1,5 +1,5 @@
 雨停以前　Before the Rain Stops
-繁體中文　·　English　　0.9.4  Playtest
+繁體中文　·　English　　0.9.5  Playtest
 
 Windows 10 / 11 x64
 先把整個 ZIP 解壓縮。開啟資料夾內的 BeforeTheRainStops.exe。
@@ -33,6 +33,12 @@ F11　桌面版全螢幕切換
 靠窗的空位　校門有一張 27 路公車班次表。取得警衛室的學生票後，按 B 查看車票。
 攤開翻到背面，核對上車站、時間和下車站。回校門看鐵門柱上的班次表。
 車內沿走道前進。按 H 查手記，Esc 可回校門。調查進度會保留，不影響結局。
+
+校犬觀察日記　往東走到車棚旁的側門，查看值班鈴下的竹籃或地上的報紙。
+選兩片交換，連選同一片兩次可以掉頭。拼好後，按 B 翻閱校刊背面的採訪備註。
+第二章查出午間點播的笑聲來源，再回來補錄。照說明按 E，每段有不同錄法。
+黃褐色圓點標示校刊目標。錄音時按 H 查看操作。錄完上三樓混音、交件。
+如果需要更寬鬆的操作，在設定裡開啟輔助。每段會自動存檔，結局另計。
 
 校刊相機　V 舉起或收起，E 拍照，R 或滾輪變焦，B 檢視底片。
 手把用方向鍵左舉起或收起，方向鍵下變焦，A 拍照，Y 看底片。
@@ -91,6 +97,14 @@ game renderer only. The device camera is never accessed.
 The Window Seat is optional. Find the guard room ticket. Open the bag
 and read both sides, then check the Route 27 timetable at the gate.
 Press H for the journal on board. Pause to leave and save your place.
+
+Observing Yellow. Go east to the bike shed, near the side gate.
+Look under the bell for a basket of papers. Select two pieces to swap
+them or the same piece twice to turn it. B reopens the paper and notes.
+Find the source of the laughter in Chapter II, then return to record.
+A gold circle marks the next stop. H shows the controls for each take.
+Mix and file your recordings on 3F. Each take is saved to your current run.
+Use assistance in Settings for easier timing. This story is optional.
 
 Saved games are local to each browser and desktop installation.
 To move a run, choose Pause → Load game → Export save and pick a slot.
