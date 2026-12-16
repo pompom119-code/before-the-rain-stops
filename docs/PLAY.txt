@@ -1,5 +1,5 @@
 雨停以前　Before the Rain Stops
-繁體中文　·　English　　0.9.5  Playtest
+繁體中文　·　English　　0.9.6  Playtest
 
 Windows 10 / 11 x64
 先把整個 ZIP 解壓縮。開啟資料夾內的 BeforeTheRainStops.exe。
@@ -39,6 +39,20 @@ F11　桌面版全螢幕切換
 第二章查出午間點播的笑聲來源，再回來補錄。照說明按 E，每段有不同錄法。
 黃褐色圓點標示校刊目標。錄音時按 H 查看操作。錄完上三樓混音、交件。
 如果需要更寬鬆的操作，在設定裡開啟輔助。每段會自動存檔，結局另計。
+
+星期五電影會　活動中心的後排有輛小推車。取走借用單，B 可重看日誌。
+第三章拼好「第六格」，到三樓視聽教室找片盒。用 M 確認下一站。
+機件與旁邊的按鈕都可操作。試片時左右鍵對焦，上下鍵調整配樂起點。
+網頁版會在選擇放映時下載短片。可直接選「工作照版」，保留配樂與解謎。
+放映時可以走動或蹲下。按 H 暫停、看提示，或者保留進度離場。
+在活動中心按 B，打開「星期五電影會」，選「接續放映」就能回到上一段。
+播放停住時，聽茶碗的輕響，對準椅背按 E。完成寄存後可以回活動中心重映。
+
+主選單 → 收藏紀錄 → 校史室。完成支線後，作品會留在這部裝置上。
+可以翻車票、重聽補錄帶，或在檢片臺讀 21 段鉛筆註記。
+空白鍵播放或暫停，方向鍵左右或滾輪逐格，Page Up 和 Page Down 換鏡。
+拖曳時間尺可直接選格。三枚章收齊後試試翻轉借閱卡。
+寄存紀錄與當輪進度分開。載入完成支線的存檔也能補登。
 
 校刊相機　V 舉起或收起，E 拍照，R 或滾輪變焦，B 檢視底片。
 手把用方向鍵左舉起或收起，方向鍵下變焦，A 拍照，Y 看底片。
@@ -105,6 +119,23 @@ Find the source of the laughter in Chapter II, then return to record.
 A gold circle marks the next stop. H shows the controls for each take.
 Mix and file your recordings on 3F. Each take is saved to your current run.
 Use assistance in Settings for easier timing. This story is optional.
+
+Friday Film Club. Get the loan slip behind the last row of the assembly hall.
+B opens the projection log. After “Frame six” in Chapter III, look for a tin
+in the third-floor AV room. M shows the next stop. Use the hardware or buttons.
+For focus use Left and Right. Up and Down adjust the start of the score.
+The website fetches the film on request. Stills mode keeps music and puzzles.
+Walk or crouch during the show. H pauses, gives cues and lets you leave.
+To return, open Friday Film Club in your bag inside the hall. Select Resume show.
+When the print stops, listen for bowl taps. Aim at chair backs and press E.
+After filing the print, return to the projector for a full replay.
+
+Title → Collection → School Archive. File the optional stories to keep
+the ticket, recording and film available here across playthroughs.
+The viewer has 21 notes. Space plays or pauses. Step through frames with
+Left, Right or the wheel. Page Up and Page Down change shots. Drag the
+ruler to seek. Once you have three stamps, turn the loan card over.
+The stamps stay on this device. Loading a finished story adds its stamp.
 
 Saved games are local to each browser and desktop installation.
 To move a run, choose Pause → Load game → Export save and pick a slot.

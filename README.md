@@ -29,13 +29,17 @@
 
 [**校犬觀察日記**](docs/weekly.jpg)　沿著車棚找側門。竹籃裡有一期被雨泡開的《青川週訊》。拼好它，看看背面的鉛筆字。查明第二章「午間點播」那陣笑聲從哪裡來，再帶著收音機去找小黃。每一段補錄都會另記進度，不影響四種結局。
 
+[**星期五電影會**](docs/matinee.jpg)　活動中心後排的小推車上還壓著一張借用單。第三章拼好「第六格」，往三樓視聽教室找片盒。接回斷掉的膠片，放映二十年前的短片《讓路》。銀幕上有個人站了起來。我明明還沒動。
+
+[**校史室**](docs/reading-room.jpg)　從主選單「收藏紀錄」走進校史室，翻回那張車票、重聽小黃的訪問、逐格讀予安留在電影拷貝上的鉛筆字。每完成一段故事，借閱卡上就多一枚章。三枚都蓋好了，別忘了看看背面。
+
 [**校刊末頁**](docs/press.jpg)　按 `V` 舉起校刊相機。用 `R` 變焦，`E` 按快門，`B` 看底片。校刊需要十二張照片。有一張題目是「兩輛車」，只留下一輛會發生什麼事，主角比誰都清楚。可將自己拍攝的單張照片或排好的整頁匯出為 JPG。
 
 [**聲音地圖**](docs/sound-map.jpg)　找回的聲音可以在書包裡倒帶重聽。某些差異只有戴起耳機、把錄音拉回同一秒才容易聽出。每卷都有同步字幕。校園的鐘隨調查推進，你有時間把一頁讀完。
 
 **第一次遊玩**　面向桌上的微光按 `E`，讀完便條選「記入手記」。按 `M` 看地圖，`H` 查看分段提示。若瀏覽器擋住滑鼠鎖定，可在畫面上拖曳，或用方向鍵環視。以 `Esc` 暫停後可以存入另一個欄位。檢視時按 `R` 翻面，`Z` 放大。換電腦時可以從「讀取存檔」匯出進度檔，在新裝置選擇「匯入存檔」。
 
-**網頁測試版本**　0.9.5。設計以首次探索約 4 至 6 小時為目標，尚待盲測。各裝置幀率取決於顯示卡及解析度。Windows x64 獨立版使用 Electron，尚需 Windows 10 和 11 實機驗收。十四項成就先記在本機，Steam 連線需發行方的正式 App ID 及後台設定。
+**網頁測試版本**　0.9.6。設計以首次探索約 4 至 6 小時為目標，尚待盲測。各裝置幀率取決於顯示卡及解析度。Windows x64 獨立版使用 Electron，尚需 Windows 10 和 11 實機驗收。十四項成就先記在本機，Steam 連線需發行方的正式 App ID 及後台設定。
 
 ## Play in English
 
@@ -46,5 +50,9 @@ June 18, 2004. You came back to school for a master tape. At seven, the annivers
 An optional memory, **The Window Seat**, starts with the folded student ticket from the guard room. Read the back of the ticket and check the timetable on the gatepost. You can leave the bus at any time through the pause menu.
 
 In [**Observing Yellow**](docs/weekly.jpg), look for a basket underneath the bell at the side gate, east of the main entrance. Piece together the school paper and read the pencil notes on the back. After finding the source of the laughter in “By request”, come back with the receiver. The optional story has its own progress within each save.
+
+In [**Friday Film Club**](docs/matinee.jpg), get the projector loan slip in the assembly hall. After “Frame six” in Chapter III, return a damaged 16 mm print to the screen. Who is standing in the beam? Press H to pause or hear the next passage. An optional stills mode keeps the music and puzzles.
+
+Open [**School Archive**](docs/reading-room.jpg) in Collection to read the bus diary, listen to the school paper’s recording and study the film one frame at a time. Each story earns a stamp. With all three stamps, turn the loan card over.
 
 
