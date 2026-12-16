@@ -1,5 +1,5 @@
 雨停以前　Before the Rain Stops
-繁體中文　·　English　　0.9  Playtest
+繁體中文　·　English　　0.9.1  Playtest
 
 Windows 10 / 11 x64
 先把整個 ZIP 解壓縮。開啟資料夾內的 BeforeTheRainStops.exe。
@@ -25,10 +25,18 @@ C　蹲下　　　　　　E 或空白鍵　互動或躲藏　　 F　手電筒
 B 或 Tab　書包　　 J　手記　　 M　地圖　　　 H　提示
 Esc 或 P　暫停　　 F5　快速存檔　　　　　　　 F8　顯示或隱藏介面
 F11　桌面版全螢幕切換
+檢視物件時可拖曳旋轉。R 翻面，Z 放大或還原。滾輪或加減鍵調整大小。
+檢視照片時按一下可放大，再按一下或按 Esc 還原。
 
 每次重要進度都會存檔。暫停選單提供三個手動欄位，另有一個快速欄位。
 進度、成就和結局存在使用中的瀏覽器或桌面版本機。請勿清除網站資料。
+換裝置時，在暫停選單的「讀取存檔」按「匯出存檔」，選擇要攜帶的欄位。
+在另一台電腦的主畫面或讀取選單按「匯入存檔」，選擇剛才的 JSON 檔案。
+預覽章節和時間後確認。進度先放入「匯入」欄，讀取後才更新自動存檔。
+這個檔案包含該輪遊戲的物品、紙鶴和任務進度。設定及歷史成就留在原裝置。
+
 追逐時先衝過轉角，關上門或對著鐵櫃按 E。等聽不見腳步再出來。
+走遠後可以關燈蹲行。急跑的腳步較響，有機會穿過門板引來追逐者。
 
 English
 Extract the entire archive. Launch BeforeTheRainStops.exe. Keep its sibling files
@@ -43,12 +51,20 @@ Use E to inspect items, slide doors and hide in lockers. Hold your aim for
 field recordings. The game does not use your microphone.
 Use B for the bag, J for records, M for the map and H for hints.
 Esc pauses. F5 quicksaves. F8 toggles the HUD. F11 toggles fullscreen.
-Local saves are separate between browsers and the desktop application.
+When inspecting a prop, drag to rotate. Press R to turn it over and Z to enlarge.
+The wheel and +/- keys adjust the scale. Click a photo to enlarge or restore it.
+Saved games are local to each browser and desktop installation.
+To move a run, choose Pause → Load game → Export save and pick a slot.
+On the other device choose Import save on the title screen or the load menu.
+Confirm the preview, then load the imported slot to resume and update autosave.
+Your run includes items and cranes. Settings and past achievements stay local.
 
 Controls for a standard gamepad
 Left stick moves. Right stick looks. RB runs. A interacts. B crouches.
 X toggles the torch. Y opens the bag. View opens the map. Menu pauses.
-D-pad Up asks for a hint. In menus use A to select and B to go back.
+D-pad Up asks for a hint. LB opens the journal.
+In menus use A to select and B to go back. Left/Right adjusts sliders.
+When inspecting, rotate with the right stick. X flips and Y enlarges.
 
 Third-party attribution and the original sound credits are in CREDITS.md.
 https://github.com/pompom119-code/before-the-rain-stops/blob/main/docs/CREDITS.md

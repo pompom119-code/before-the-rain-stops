@@ -1,6 +1,6 @@
-@font-face{font-family:Brush;src:url(assets/fonts/brush.woff2) format('woff2');font-display:swap}
-@font-face{font-family:Ming;src:url(assets/fonts/serif.woff2) format('woff2');font-display:swap}
-@font-face{font-family:Kai;src:url(assets/fonts/kai.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Brush;src:url(assets/fonts/brush.woff2?v=0f62373a8ab3af) format('woff2');font-display:swap}
+@font-face{font-family:Ming;src:url(assets/fonts/serif.woff2?v=19d0c5e336af96) format('woff2');font-display:swap}
+@font-face{font-family:Kai;src:url(assets/fonts/kai.woff2?v=3b097f001c727e) format('woff2');font-display:swap}
 :root{
  --white:#e6e4d8;--fog:#9baaa6;--line:#9bafa737;--red:#c3493d;--gold:#cfbc91;
  --serif:Ming,'Songti TC','PMingLiu','Times New Roman',serif;--ink:Kai,'Kaiti TC',serif;
@@ -335,3 +335,130 @@ body[data-clean][data-mode=play] #hud > :not(#hideMask),body[data-clean][data-mo
 .credits [lang=en]{font-size:clamp(12px,.86vw,16px);color:var(--fog);user-select:text}
 @media(max-width:740px){.credits{display:block}.credits article{margin-bottom:1em}}
 @media(hover:none) and (orientation:landscape){#chips{bottom:1vh;right:2.8vw;font-size:10px}#touchActions{bottom:9.1vh;gap:6px}#touchActions button{padding:.55em .71em}}
+
+/* A matching set of fourteen enameled school pins in the record book and toast. */
+.enamel{display:inline-block;flex:none;aspect-ratio:1;width:3.54em;border-radius:50%;background-image:url("assets/medals.webp");background-size:700% 200%;box-shadow:0 2px 9px #0008}
+.unlit{filter:grayscale(1);opacity:.58}
+#badge{display:flex;align-items:center;gap:.87em;padding:.79em 1.36em .8em .9em}
+#badge small{color:#ebcfa1;letter-spacing:.18em;font-size:.7em}
+#badge b{letter-spacing:.05em;font-weight:500}
+.reward.slot{gap:.82em;line-height:1.38;min-width:0;padding:.97em .79em;cursor:default}
+.reward:not(.earned){color:#a9b7ae}
+.reward.earned{border-color:#b4a87e52;background:linear-gradient(80deg,#714b261f,transparent)}
+.reward.slot small{margin-top:.37em;line-height:1.5;font-size:clamp(11px,.82vw,16px);color:#a3b4af;letter-spacing:.029em}
+.reward.slot em{display:block;font-style:normal;font-size:.68em;letter-spacing:.14em;margin-top:.53em;color:#7f9692}
+.reward.slot.earned em{color:#dfb17c}
+.reward.slot svg{flex:none;width:2.33em;opacity:.63}
+.reward.slot:focus-visible,.reward.slot.pad{outline:1px solid #c8b38a;outline-offset:-1px}
+@media(max-width:650px){.reward.slot{flex-direction:column;text-align:center;padding:.8em .47em;font-size:14px}.reward .enamel{width:2.85em}.reward.slot svg{height:1.86em}.reward.slot small{font-size:12px}}
+
+body:is([data-mode="collection"],[data-mode="settings"],[data-mode="title"],[data-mode="paused"],[data-mode="map"],[data-mode="slots"]) #badge{display:none}
+
+/* Narrow windows preserve the centre sight line and touch controls. */
+#helpbar span,#chips{white-space:nowrap}
+#prompt{width:max-content;max-width:65vw;text-wrap:balance}
+@media(max-width:1030px){
+ #helpbar{gap:.85em}
+ #chips{gap:.67em;letter-spacing:.05em}
+ #receiver{top:24vh}
+ #status{max-width:53vw}
+ #badge{padding:.55em .8em;gap:.57em;max-width:37vw}
+ #badge b{font-size:15px}
+ #badge .enamel{width:2.65em}
+}
+@media(max-width:780px){
+ #helpbar{gap:.96em}
+ #helpbar span:nth-child(3),#helpbar span:nth-child(6){display:none}
+ #status{max-width:50vw;top:3.5vh;padding-left:.66em}
+ #badge{top:3.5vh;right:3vw;max-width:40vw}
+ #badge small{font-size:9px;letter-spacing:.079em}
+ #badge b{font-size:14px;line-height:1.47}
+ #chips{font-size:12px}
+ #toast{padding:.34em 1.1em}
+ #caption{padding:.27em 1.13em;letter-spacing:.04em}
+}
+@media(max-width:600px){
+ #helpbar{bottom:9vh;font-size:11px;gap:.78em}
+ #chips{bottom:3vh;font-size:13px}
+ #badge{font-size:12px;padding:.53em .63em;max-width:39vw}
+ #badge b{font-size:13px;letter-spacing:.04em}
+ #badge .enamel{width:2em}
+ #status{max-width:51vw}
+ #status b{font-size:16px;line-height:1.42;letter-spacing:.09em}
+ #status small{font-size:12px;line-height:1.4}
+ #receiver{top:22.5vh}
+ #breath{top:62vh;bottom:auto;width:33vw}
+ #prompt{max-width:88vw;top:54.5%;font-size:16px}
+}
+@media(hover:none) and (max-aspect-ratio:1/1){
+ #chips{bottom:2.1vh}
+ #touchActions{gap:6px}
+ #touchActions button{font-size:13px;padding:.77em .7em}
+ #walk{width:104px;height:104px}
+ #toast{bottom:auto;top:24vh;padding:.4em 1.1em;max-width:91vw;font-size:14px}
+ #caption{bottom:auto;top:37vh;padding:.16em .78em}
+ #hud.hiding #prompt{top:49.5%}
+ #hud:has(#receiver:not([hidden])) #caption{top:34.5vh}
+ body:has(#receiver:not([hidden])) #toast{top:12vh}
+}
+@media(hover:none) and (orientation:landscape){
+ #toast{bottom:12vh;max-width:53vw;padding:.16em .45em;line-height:1.4;font-size:14px}
+ #caption{bottom:4vh;max-width:56vw;line-height:1.27;padding:.14em .53em}
+ #walk{width:min(24vh,115px);height:min(24vh,115px)}
+ #prompt{max-width:51vw;font-size:14px}
+ #touchActions button{font-size:13px}
+ #touchActions{gap:5px}
+ #receiver{top:3.2vh;left:64%;font-size:10px;width:188px;padding:.53em .92em}
+ #receiver b{font-size:11px}#receiver div{margin:.32em 0}
+ #status{max-width:42vw}
+ #hud.hiding #prompt{top:70%}
+ body:has(#receiver:not([hidden])) #badge{display:none}
+}
+@media(hover:none){#prompt kbd{display:none}}
+@media(max-height:520px) and (min-aspect-ratio:4/3){#breath{bottom:3vh}}
+
+/* Physical evidence viewer */
+.examine{display:flex;gap:1.05em;align-items:center;justify-content:center;padding:.5em 0;font:clamp(12px,.9vw,16px) var(--sans)}
+.examine small{font-size:inherit}
+.examine button{font:inherit;letter-spacing:.05em;display:inline-flex;align-items:center;gap:.52em;color:#dacdb1;border-bottom:1px solid #cfbc916b;padding:.55em .24em}
+.examine button:hover{color:#fff;border-color:#efe6c3}
+.examine kbd{padding:.2em .38em;font-size:.89em}
+body[data-loupe] #turn{position:fixed;z-index:13;inset:0;background:radial-gradient(ellipse,#152021,#050809 77%);display:grid;place-content:center;place-items:center}
+body[data-loupe] #turn canvas{height:85vh;max-height:85vh;width:min(96vw,105vh);object-fit:contain}
+body[data-loupe] .evidence{animation:none;transform:none}
+body[data-loupe] .evidence>.objectside+div{visibility:hidden}
+body[data-loupe] #overlay{overflow:hidden}
+@media (pointer:coarse){.examine kbd{display:none}}
+@media (max-aspect-ratio:4/5){#object{max-height:20vh}.examine{padding:0}}
+@media (max-height:550px){.examine{font-size:11px;gap:.83em}.examine button{padding:.4em 0}}
+/* Keep late-game mixing tasks within reach at 720p and on short touch screens. */
+#station.use:has(.pick:nth-child(6)){grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+#station.use .pick{padding:.6em .8em;letter-spacing:.016em;gap:.72em;text-align:left}
+@media (max-height:600px),(max-width:520px){
+ #station.use .pick{font-size:clamp(12px,1.5vw,15px);gap:.55em;padding:.51em .61em}
+ #station.use .pick i{font-size:10px}
+}
+@media (max-height:480px) and (min-aspect-ratio:4/5){
+ .mechanism .head h2{font-size:21px;margin-top:4px}
+ .mechanism .head{padding-bottom:6px}
+ .mechanism .meterLabel{margin-bottom:.38em}
+}
+/* Long documents scroll independently so the take/record button stays visible. */
+.sheet{max-height:calc(90vh - 99px);overflow:auto;scrollbar-width:thin;scrollbar-color:#5b503e77 transparent}
+.sheet.pad,.sheet:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
+@media (max-height:480px) and (min-aspect-ratio:4/5) {
+ body:is([data-mode=puzzle],[data-mode=inspect]) #overlay{padding:7px 3.6vw}
+ .panel.mechanism{gap:7px}
+ .mechanism .actions{margin-top:2px}
+ .evidence .actions{margin-top:10px}
+ .sheet{max-height:calc(100vh - 71px)}
+ .mechanism .puzzleText p{font-size:14px;line-height:1.5}
+ .mechanism .kitDirections{margin:.6em 0;line-height:1.5}
+ .mechanism .toolrow{margin-top:.7em}
+}
+@media(max-aspect-ratio:4/5){
+ body:is([data-mode=puzzle],[data-mode=inspect]) #overlay{padding-block:14px}
+ .sheet{max-height:calc(71vh - 135px)}
+ .sheet p{line-height:1.79}
+}
+body:is([data-mode=inspect],[data-mode=puzzle],[data-mode=map],[data-mode=bag],[data-mode=collection],[data-mode=hint]) #badge{opacity:0;transition-duration:.13s}
