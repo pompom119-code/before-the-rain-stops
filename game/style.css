@@ -327,3 +327,11 @@ body[data-mode=ending] #overlay.film{padding:0;display:block;background:none;bac
 .coda .flat:hover,.coda .flat:focus{opacity:1}
 html:lang(en) .coda .sub{letter-spacing:.029em;line-height:1.52}
 body[data-clean][data-mode=play] #hud > :not(#hideMask),body[data-clean][data-mode=play] :is(#toast,#badge,#touch){display:none!important}
+.credits{display:grid;grid-template-columns:1fr 1fr;gap:1.3em 2em;max-height:61vh;padding:1em 1em .9em 0}
+.credits article{padding:1em 0 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.credits article:first-child{grid-column:1 / -1}
+.credits h3{font:500 clamp(13px,1.02vw,23px) var(--serif);color:var(--gold);letter-spacing:.094em;margin:.2em 0 .75em}
+.credits p{font:clamp(14px,1.01vw,21px)/1.65 var(--sans);letter-spacing:.024em;margin:0 0 .71em;color:var(--white)}
+.credits [lang=en]{font-size:clamp(12px,.86vw,16px);color:var(--fog);user-select:text}
+@media(max-width:740px){.credits{display:block}.credits article{margin-bottom:1em}}
+@media(hover:none) and (orientation:landscape){#chips{bottom:1vh;right:2.8vw;font-size:10px}#touchActions{bottom:9.1vh;gap:6px}#touchActions button{padding:.55em .71em}}

@@ -1,6 +1,6 @@
 # 雨停以前　Before the Rain Stops
 
-[進入遊戲　Play in browser](https://pompom119-code.github.io/before-the-rain-stops/game/)　·　[下載與版本](https://github.com/pompom119-code/before-the-rain-stops/releases)　·　[操作手冊](docs/PLAY.txt)　·　[製作與授權](docs/CREDITS.md)
+[進入遊戲　Play in browser](https://pompom119-code.github.io/before-the-rain-stops/game/)　·　[三分鐘遊戲實拍](https://pompom119-code.github.io/before-the-rain-stops/trailer/)　·　[下載與版本](https://github.com/pompom119-code/before-the-rain-stops/releases)　·　[操作手冊](docs/PLAY.txt)　·　[製作與授權](docs/CREDITS.md)
 
 ![青川高中，放學後的操場。遊戲引擎實拍](docs/courtyard.jpg)
 
