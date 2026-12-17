@@ -1,5 +1,5 @@
 雨停以前　Before the Rain Stops
-繁體中文　·　English　　0.9.7  Playtest
+繁體中文　·　English　　0.9.8  Playtest
 
 Windows 10 / 11 x64
 先把整個 ZIP 解壓縮。開啟資料夾內的 BeforeTheRainStops.exe。
@@ -22,6 +22,18 @@ https://pompom119-code.github.io/before-the-rain-stops/game/
 打開書包的「聲音地圖」可播放本輪錄音。主畫面「收藏紀錄」會保留歷次發現。
 播放器裡按空白鍵暫停，左右鍵跳轉五秒，或拖曳聲波圖。字幕按鈕可單獨切換。
 校園時鐘依調查進度推進。可以放心閱讀，花時間推理不會錯過結局。
+
+兩人值日　西側舊講堂
+從「收藏紀錄 → 校史室 → 兩人值日　試走」直接試玩第一聯，進度另存。
+在主線完成第一章「水桶旁的三拍」後，按 B 打開書包，選「兩人值日」。
+其餘三聯隨各章調查開放。上一聯交還後，可以重走或回校園。支線不改動四個結局。
+先看門廳右邊的值日簿，調查微光。拿到錄音機後，R 開始錄自己的步伐和動作，
+再按 R 停止，到另一邊按 V 回放。控制器用十字鍵下、左。觸控用「錄」、「播」。
+留在原地也能錄。最長 75 秒，播放完會站在最後的位置。每次只保留一段動作。
+沒有使用麥克風。解完該項或離開時清除帶子。存檔會記下完成的調查和找齊的紙片。
+講堂內 B 或 M 看值日簿與平面圖，H 看提示和路線。站在立麥聽試音時按 E 可略過。
+黑暗中跑步與手電筒會引起注意。關燈，蹲在屏風後，或按 E 躲進綠色器材櫃。
+從 Esc 選單可以回到校園。若進入的是試走，離開後會回校史室。
 
 指印
 四章各有一段手部回憶。按 E 啟動或暫停，左右鍵定位，R 重播，Esc 略過。
@@ -113,6 +125,22 @@ Look for the subject name. Three pictures complete a page for export.
 The roll holds 36 shots on this device, separately from progress. Enlarge,
 export or delete individual photos. Taking photos is optional. It uses the
 game renderer only. The device camera is never accessed.
+
+Last Pair Out · West lecture hall
+Under Collection → School archive, choose Last Pair Out to try sheet one.
+The archive keeps its own rehearsal save. In the story, investigate
+“Three beats by the bucket” in Chapter I and open your satchel with B.
+Each chapter opens another sheet. File them in order. None changes an ending.
+Read the ledger to your right. Once you find the recorder, use R to start
+and stop a take. Walk over to the other side and press V to play it back.
+On a controller use D-pad Down and Left. On touch screens use Rec and Play.
+Record movement and interaction, including standing on a plate. One take
+lasts up to 75 s. The double holds its last position at the end. No microphone
+is used. Solving the task, leaving or reloading clears your take. Filed notes
+and recovered scraps stay in the save. B or M opens the plan. H shows a route.
+E skips the sound check at the microphone. In the blackout, crouch behind
+a screen or press E to hide in a green cupboard. A torch can give you away.
+Pause to return to school, or to the archive if this was a rehearsal.
 
 The Window Seat is optional. Find the guard room ticket. Open the bag
 and read both sides, then check the Route 27 timetable at the gate.
