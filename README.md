@@ -1,6 +1,6 @@
 # 雨停以前　Before the Rain Stops
 
-[進入遊戲　Play in browser](https://pompom119-code.github.io/before-the-rain-stops/game/)　·　[三分鐘遊戲實拍](https://pompom119-code.github.io/before-the-rain-stops/trailer/)　·　[下載與版本](https://github.com/pompom119-code/before-the-rain-stops/releases)　·　[操作手冊](docs/PLAY.txt)　·　[製作與授權](docs/CREDITS.md)
+[進入遊戲　Play in browser](https://pompom119-code.github.io/before-the-rain-stops/game/)　·　[〈另一隻耳朵〉劇情宣傳片](https://pompom119-code.github.io/before-the-rain-stops/trailer/)　·　[下載與版本](https://github.com/pompom119-code/before-the-rain-stops/releases)　·　[操作手冊](docs/PLAY.txt)　·　[製作與授權](docs/CREDITS.md)
 
 ![青川高中，放學後的操場。遊戲引擎實拍](docs/courtyard.jpg)
 
@@ -9,6 +9,10 @@
 二年七班的林予安回學校取一捲母帶。七點，校慶廣播就會自動開始。全班都記得那陣笑聲，卻沒有兩個人記得笑聲以前發生了什麼。
 
 故事發生在虛構的臺北縣立青川高中。第一人稱、單人、環境解謎、繁體中文及英文。建議戴耳機遊玩。內容涉及霸凌、密閉空間、突發聲響、追逐和閃光，可調整閃光、鏡頭晃動、字幕及難度。
+
+「妳來當我的另一隻耳朵，好不好？」
+
+[**看三分鐘預告〈另一隻耳朵〉**](https://pompom119-code.github.io/before-the-rain-stops/trailer/)　芷寧想替學校做一張閉著眼睛也能看見的地圖。聽聽雨落在樹葉和鐵皮上的差別，再聽聽走廊裡有幾個人的腳步。國語旁白，繁中及英文字幕。[閱讀逐字稿](https://pompom119-code.github.io/before-the-rain-stops/trailer/transcript.txt?v=098)
 
 ## 一捲少了七秒的錄音帶
 
@@ -50,6 +54,8 @@
 ## Play in English
 
 June 18, 2004. You came back to school for a master tape. At seven, the anniversary programme will air. Everyone remembers the laughter. Seven seconds have gone missing.
+
+[**The Other Ear**](https://pompom119-code.github.io/before-the-rain-stops/trailer/) follows two friends making a map you could see with your eyes closed. Listen to the rain on the leaves, then on a tin roof. How many sets of footsteps do you hear in the hall? The three-minute story trailer features Mandarin narration, Chinese and English subtitles and optional sound captions. [Read the transcript](https://pompom119-code.github.io/before-the-rain-stops/trailer/transcript.txt?v=098).
 
 [Start the game](https://pompom119-code.github.io/before-the-rain-stops/game/) and select **English** at the top right. Use WASD and the mouse, E to interact, F for the torch, Shift to run and C to crouch. Press M for the map, B for belongings and H for progressive hints. Your first clue is the guard’s note on the desk. Open Sound map in the satchel to replay your field recordings with timed captions. Press V to raise the camera, R to zoom and E to take a photo. Open the film roll with B. Collect all twelve subjects to read the editor’s correction. See the [bilingual controls](docs/PLAY.txt) for gamepad bindings and accessibility options.
 
