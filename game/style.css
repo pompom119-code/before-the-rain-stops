@@ -1,6 +1,6 @@
 @font-face{font-family:Brush;src:url(assets/fonts/brush.woff2?v=ec12c7c62af499) format('woff2');font-display:swap}
-@font-face{font-family:Ming;src:url(assets/fonts/serif.woff2?v=f5418276d7bd9e) format('woff2');font-display:swap}
-@font-face{font-family:Kai;src:url(assets/fonts/kai.woff2?v=9c492fbd3359fd) format('woff2');font-display:swap}
+@font-face{font-family:Ming;src:url(assets/fonts/serif.woff2?v=73949542d29197) format('woff2');font-display:swap}
+@font-face{font-family:Kai;src:url(assets/fonts/kai.woff2?v=827159eb147cbd) format('woff2');font-display:swap}
 :root{
  --white:#e6e4d8;--fog:#9baaa6;--line:#9bafa737;--red:#c3493d;--gold:#cfbc91;
  --serif:Ming,'Songti TC','PMingLiu','Times New Roman',serif;--ink:Kai,'Kaiti TC',serif;
@@ -1330,4 +1330,66 @@ body[data-mode=collection] .tabs button{font-size:clamp(14px,1.17vw,19px)}
  #marginal{min-height:4em}
  #studyCaption{min-height:0}
  .pencilNotes .studyNav{order:-1}
+}
+
+/* Handprints. Leave the centre open all the way to the film gate. */
+body[data-mode=brief][data-hand] #overlay{
+ padding:0;overflow:hidden;display:block;backdrop-filter:none;background:transparent
+}
+#handShell{
+ --edge:clamp(20px,4vw,93px);--base:clamp(16px,4.34vh,67px);--button:clamp(43px,5.7vh,70px);
+ position:absolute;inset:0;isolation:isolate;user-select:none;color:#eee8da;
+ background:linear-gradient(180deg,#00090c96,#04090d00 18%,#04090d00 73%,#030808ed);
+ font:clamp(14px,1.1vw,21px)/1.4 var(--sans);letter-spacing:.04em
+}
+#handShell:is([data-state=loading],[data-state=lost]){background:radial-gradient(ellipse at 66% 11%,#172628,#020809)}
+#handMessage{display:none;max-width:min(86%,546px);text-align:center;line-height:1.9;font-family:var(--serif);letter-spacing:.133em}
+#handShell:is([data-state=loading],[data-state=lost]) #handMessage{display:block;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
+.handWhere{position:absolute;left:var(--edge);top:var(--base);display:flex;gap:.89em;align-items:center;text-shadow:0 1px 7px #000,0 0 24px #000d}
+.handWhere i{font:italic clamp(24px,2.4vw,49px)/1 Georgia,serif;color:#eac995;border-right:1px solid #fff6;padding:.166em .427em .166em 0}
+.handWhere span{font-size:.77em;letter-spacing:.17em}
+.handWhere b{display:block;font:1.56em/1.45 var(--serif);letter-spacing:.13em}
+html:lang(en) .handWhere b{letter-spacing:.021em}
+.handControls{position:absolute;left:var(--edge);right:var(--edge);bottom:var(--base);display:flex;align-items:center;gap:clamp(14px,2.1vw,57px)}
+.handButton{display:inline-flex;padding:.44em .16em;gap:.53em;align-items:center;justify-content:center;font-weight:500;min-height:var(--button);letter-spacing:.11em;white-space:nowrap}
+html:lang(en) .handButton{letter-spacing:.031em}
+#handDo{color:#162222;padding:.44em 1.2em;background:#e0ceaa;min-width:11.22em;border:1px solid #fff5}
+#handDo:hover:not(:disabled){color:#111917;background:#fff1ce}
+#handDo:disabled{opacity:.63}
+#handDo kbd{background:transparent;color:inherit;box-shadow:none;font-size:.79em;min-width:1.72em;height:1.72em;border:1px solid #0d16177a}
+#handSkip{border-left:1px solid #fff5;padding-left:clamp(14px,2.1vw,57px);margin-right:-.21em}
+#handSeek{--head:0%;appearance:none;-webkit-appearance:none;cursor:ew-resize;min-width:36px;flex:auto;width:0;margin:0;
+ background:linear-gradient(to right,#f8e4bb var(--head),#c1ccc85c var(--head)) center/100% 3px no-repeat;height:var(--button);border:0;padding:0;accent-color:#f4dcae}
+#handSeek::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:10px;height:19px;background:#fff1d1;border:1px solid #edd6ab;box-shadow:0 2px 8px #000}
+#handSeek::-moz-range-thumb{border-radius:0;width:9px;height:18px;background:#fff1d1;border:1px solid #edd6ab}
+#handTime{font:normal .88em var(--mono);letter-spacing:.039em;font-variant-numeric:tabular-nums;color:#e3e4da;white-space:nowrap}
+#handCaption:not(:empty){
+ position:absolute;bottom:calc(var(--base) + var(--button) + 2.32vh);
+ left:50%;width:max-content;max-width:85vw;transform:translateX(-50%);
+ background:#050c0deb;color:#f8edcf;font:clamp(14px,1.18vw,24px)/1.6 var(--sans);
+ text-align:center;padding:.26em .87em;letter-spacing:.048em;pointer-events:none
+}
+#boxhand{margin-left:auto}
+.handIndex .row{width:100%}
+body[data-clean][data-hand] #handShell{display:none}
+@media(pointer:coarse){
+ #handDo kbd{display:none}
+ #handDo{min-width:8.3em}
+}
+@media(max-width:760px),(max-height:516px){
+ #handShell{--edge:3.6vw;--base:max(11px,3.6vh);--button:38px;font-size:13px}
+ .handControls{gap:1.88vw}
+ .handWhere{gap:.71em}
+ .handWhere i{font-size:21px}
+ .handWhere b{font-size:1.32em}
+ #handReset span,#handTime{display:none}
+ #handDo{min-width:7em;padding:.35em .86em}
+ #handSkip{padding-left:2vw}
+ #handCaption:not(:empty){font-size:13px;max-width:94vw}
+}
+@media(max-width:500px){
+ .handControls{display:grid;grid-template-columns:minmax(auto,1fr) 44px 62px;gap:0 2.1vw}
+ #handSeek{grid-area:1/1/2/-1;width:100%}
+ #handDo{justify-self:start;min-width:0}
+ #handCaption:not(:empty){bottom:calc(var(--base) + 2*var(--button));max-width:91vw}
 }

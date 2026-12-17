@@ -1,5 +1,5 @@
 雨停以前　Before the Rain Stops
-繁體中文　·　English　　0.9.6  Playtest
+繁體中文　·　English　　0.9.7  Playtest
 
 Windows 10 / 11 x64
 先把整個 ZIP 解壓縮。開啟資料夾內的 BeforeTheRainStops.exe。
@@ -22,6 +22,12 @@ https://pompom119-code.github.io/before-the-rain-stops/game/
 打開書包的「聲音地圖」可播放本輪錄音。主畫面「收藏紀錄」會保留歷次發現。
 播放器裡按空白鍵暫停，左右鍵跳轉五秒，或拖曳聲波圖。字幕按鈕可單獨切換。
 校園時鐘依調查進度推進。可以放心閱讀，花時間推理不會錯過結局。
+
+指印
+四章各有一段手部回憶。按 E 啟動或暫停，左右鍵定位，R 重播，Esc 略過。
+也能拖曳下方時間軸或點選按鈕。完成後再按 E 閱讀手記。
+控制器用 A 操作，十字鍵選時間軸後左右定位，X 重播，B 返回。
+在「收藏紀錄 → 校史室 → 指印回放」重看已完成的回憶，不會改動存檔。
 
 操作
 W A S D　移動　　　滑鼠或方向鍵　環視　　　 Shift　奔跑
@@ -142,6 +148,13 @@ To move a run, choose Pause → Load game → Export save and pick a slot.
 On the other device choose Import save on the title screen or the load menu.
 Confirm the preview, then load the imported slot to resume and update autosave.
 Your run includes items and cranes. Settings and past achievements stay local.
+
+Handprints
+Each chapter contains one first-person memory. Press E to start or pause,
+Left or Right to seek, R to replay and Esc to skip. You can also drag the
+timeline. Press E at the end to read the journal. On a gamepad use A to start,
+the D-pad to navigate and seek, X to reset and B to leave. Rewatch unlocked
+memories under Collection → School archive → Handprints without affecting saves.
 
 Controls for a standard gamepad
 Left stick moves. Right stick looks. RB runs. A interacts. B crouches.
