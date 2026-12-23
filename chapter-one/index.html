@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<base href="../game/">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08191a">
+<meta name="description" content="二年七班，二十六號。六月的雨還沒停，校慶廣播帶少了七秒。第一人稱校園心理恐怖遊戲，第一章獨立試玩。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://pompom119-code.github.io/before-the-rain-stops/chapter-one/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="定中高中夜裡的操場，一把紅傘立在雨中。">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="雨停以前 · 第一章《點名以後》">
+<meta property="og:description" content="我們兩個一起錄的節目，為什麼只剩一個人的名字？">
+<meta property="og:image" content="https://pompom119-code.github.io/before-the-rain-stops/chapter-one/assets/cover.jpg">
+<title>雨停以前　點名以後｜第一章試玩</title>
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="assets/fonts/brush.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../chapter-one/style.css?v=dabef40a41b13c">
+</head>
+<body data-mode="title">
+<main id="frame">
+ <canvas id="world" tabindex="-1" aria-label="定中高中"></canvas>
+ <div id="film"></div>
+ <div id="hud" hidden>
+  <div id="mask"></div><div id="dot"></div>
+  <div id="loc"></div><div id="prompt"></div>
+  <div id="message"></div><div id="words" aria-live="polite"></div>
+  <div id="touch"><div id="walk"><i></i></div><div id="touchActions"></div></div>
+  <div id="device"></div>
+ </div>
+ <div id="cut"></div>
+ <div id="overlay"><span class="eyebrow">定中高中　／　二年七班</span></div>
+ <div id="notice" role="status"></div>
+</main>
+<script type="module">
+try{await import('../chapter-one/play.js?v=dabef40a41b13c')}
+catch(error){
+ console.error(error)
+ document.getElementById('overlay').innerHTML='<div class="sheet"><h2>雨停以前</h2><p>遊戲載入失敗，請確認連線後重新整理。<br>Check your connection and try again.</p><button onclick="location.reload()">重新整理　Reload</button></div>'
+}
+</script>
+</body>
+</html>

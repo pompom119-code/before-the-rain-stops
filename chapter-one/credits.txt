@@ -1,0 +1,18 @@
+《雨停以前》第一章〈點名以後〉獨立試玩版
+Before the Rain Stops · After Roll Call · A first-chapter playtest
+
+定中高中與故事人物均為虛構。此試玩不會存取麥克風。
+遊戲進度、敲桌的時間間隔、設定與未送出的試玩回饋只留在本機。
+No microphone or analytics. Game choices and desk-tap intervals are local.
+No responses are transmitted by the feedback form.
+
+Original chapter props created in Blender. Original score and foley.
+Original fictional voices generated locally with the Qwen3-TTS 1.7B
+VoiceDesign and Base models (Apache 2.0). No real-person samples supplied.
+No model weights are included in this build.
+For the existing school, textures, original PA, recordings and credits
+see ../docs/CREDITS.md. No trailer content is used in this demo.
+Three.js  ../game/vendor/THREE-LICENSE.txt
+Ma Shan Zheng  ../game/assets/fonts/mashanzheng-OFL.txt
+LXGW WenKai TC  ../game/assets/fonts/lxgwwenkaitc-OFL.txt
+Noto Serif TC  ../game/assets/fonts/notoseriftc-OFL.txt
