@@ -11,16 +11,17 @@
 <link rel="icon" href="icon.svg">
 <link rel="preload" href="assets/art/corridor.webp" as="image">
 <link rel="preload" href="assets/fonts/brush.woff2?v=ec12c7c62af499" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=741fa873fd91a3">
+<link rel="stylesheet" href="style.css?v=8798f271513226">
 </head>
 <body data-mode="title">
 <main id="frame">
- <canvas id="world" tabindex="-1" aria-label="青川高中"></canvas>
+ <canvas id="world" tabindex="-1" aria-label="定中高中"></canvas>
  <div id="cover"></div>
  <div id="grain"></div>
  <div id="veil"></div>
  <div id="hud" hidden>
    <div id="status"></div>
+   <div id="seventeen" hidden></div>
    <div id="receiver" hidden><small>CH. 02　/　MONO</small><strong></strong><div><i></i></div><b></b></div>
    <div id="reticle"><i></i></div>
    <div id="prompt"></div>
@@ -47,7 +48,7 @@
 <script type="module">
 const key='qingchuan.boot.retry'
 try{
-  await import('./play.js?v=741fa873fd91a3')
+  await import('./play.js?v=8798f271513226')
   try{sessionStorage.removeItem(key)}catch{}
 }catch(error){
   console.error(error)

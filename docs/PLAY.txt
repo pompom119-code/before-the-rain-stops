@@ -1,5 +1,5 @@
 雨停以前　Before the Rain Stops
-繁體中文　·　English　　0.9.8  Playtest
+繁體中文　·　English　　0.13.0  Playtest
 
 Windows 10 / 11 x64
 先把整個 ZIP 解壓縮。開啟資料夾內的 BeforeTheRainStops.exe。
@@ -7,7 +7,7 @@ Windows 10 / 11 x64
 此測試版未做商業程式碼簽章。若來源或檔案雜湊有疑問，可以先開網頁版。
 https://pompom119-code.github.io/before-the-rain-stops/game/
 
-民國九十三年六月十八日。青川高中二年七班的林予安回到雨中的校園。
+民國九十三年六月十八日。定中高中二年七班的林予安回到雨中的校園。
 晚間七點，校慶廣播將自動播出。留意每件物品的署名，也聽聽被剪掉的七秒。
 
 本作包含霸凌、密閉空間、突然出現的人影、閃光與追逐。建議先調整音量。
@@ -22,6 +22,11 @@ https://pompom119-code.github.io/before-the-rain-stops/game/
 打開書包的「聲音地圖」可播放本輪錄音。主畫面「收藏紀錄」會保留歷次發現。
 播放器裡按空白鍵暫停，左右鍵跳轉五秒，或拖曳聲波圖。字幕按鈕可單獨切換。
 校園時鐘依調查進度推進。可以放心閱讀，花時間推理不會錯過結局。
+
+社團補遺
+按 J 開手記，選「社團補遺」，可進行額外調查。當前進度會保留。
+要繼續主線，回到同一頁選「回到主線」。補遺不影響結局。
+遇到追逐時請先離開危險區域。進行中的錄音若被打斷，回到同一個收音點即可重來。
 
 兩人值日　西側舊講堂
 從「收藏紀錄 → 校史室 → 兩人值日　試走」直接試玩第一聯，進度另存。
@@ -38,6 +43,7 @@ https://pompom119-code.github.io/before-the-rain-stops/game/
 指印
 四章各有一段手部回憶。按 E 啟動或暫停，左右鍵定位，R 重播，Esc 略過。
 也能拖曳下方時間軸或點選按鈕。完成後再按 E 閱讀手記。
+第三章可按住 E 抵門，放開時錄音會繼續。選「改用單按」即可分兩次按鍵，亦可略過。
 控制器用 A 操作，十字鍵選時間軸後左右定位，X 重播，B 返回。
 在「收藏紀錄 → 校史室 → 指印回放」重看已完成的回憶，不會改動存檔。
 
@@ -83,6 +89,10 @@ F11　桌面版全螢幕切換
 可以在鎖身上直接轉動轉輪，在電話或鋼琴上按鍵，也可以直接用數字鍵輸入。
 調頻器可拖曳指針或滾動旋鈕。混音台直接推動滑桿，捲盤可以拖動或逐秒調整。
 解題時可查手記，離開手記後會回到之前的進度。關閉整個謎題則從頭開始。
+
+播出前
+使用桌上的兩台錄音座、插頭與署名條完成最後的操作。署名條可以調換或取下。
+播出前會保留存檔。播完後如回到能走動的教室，沿用平常的移動和 E 鍵互動。按 H 看提示。
 
 每次重要進度都會存檔。暫停選單提供三個手動欄位，另有一個快速欄位。
 進度、成就和結局存在使用中的瀏覽器或桌面版本機。請勿清除網站資料。
@@ -146,7 +156,7 @@ The Window Seat is optional. Find the guard room ticket. Open the bag
 and read both sides, then check the Route 27 timetable at the gate.
 Press H for the journal on board. Pause to leave and save your place.
 
-Observing Yellow. Go east to the bike shed, near the side gate.
+Observing Gou-ge. Go east to the bike shed, near the side gate.
 Look under the bell for a basket of papers. Select two pieces to swap
 them or the same piece twice to turn it. B reopens the paper and notes.
 Find the source of the laughter in Chapter II, then return to record.

@@ -1,6 +1,6 @@
 # 雨停以前　製作與素材紀錄
 
-《雨停以前》是原創單人遊戲，使用 Codex 協作開發。青川高中、人物與事件均屬虛構。本清單同時適用於網頁、桌面版與宣傳片。
+《雨停以前》是原創單人遊戲，使用 Codex 協作開發。定中高中、人物與事件均屬虛構。本清單同時適用於網頁、桌面版與宣傳片。
 
 ## 遊戲內的錄音與配樂
 
@@ -31,7 +31,7 @@
 
 攝影社短片《讓路》的故事、紙魚、木作、燈光、21 個鏡位、字幕與動作均為本專案原創。以 Blender 模型 算圖，隨遊戲提供無聲 VP9 拷貝及 21 張工作照。未使用他人的影片或動畫。校園放映的背景參考[國家電影及視聽文化中心館藏介紹](https://fa.tfai.org.tw/fa/article/38964)，正片規格參考 [Kodak 電影底片指南](https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf#page=98)。Q16 是虛構機型。
 
-小黃的外形比例參考 [FCI 臺灣犬標準](https://www.fci.be/Nomenclature/Standards/348g05-en.pdf)。犬隻的體表、短毛、骨架、動作、校刊文字與插圖、側門及修車架全由本專案製作。
+狗哥的外形比例參考 [FCI 臺灣犬標準](https://www.fci.be/Nomenclature/Standards/348g05-en.pdf)。犬隻的體表、短毛、骨架、動作、校刊文字與插圖、側門及修車架全由本專案製作。
 
 Blender 原始模型和場景程式由本專案製作。公車、票面、站牌和客運名稱均為原創。公車場景 的銘牌使用本作字型轉為網格。選單、天際線、照片與紙本物件使用九幅由 OpenAI 影像工具生成的靜態美術。 場景中的天候、海浪、移動、追逐、人物、門、列車、物品檢視與尾聲由遊戲引擎即時繪製。
 
@@ -59,3 +59,7 @@ Blender 原始模型和場景程式由本專案製作。公車、票面、站牌
 - [Noto Serif TC](../game/assets/fonts/notoseriftc-OFL.txt)、[LXGW WenKai TC](../game/assets/fonts/lxgwwenkaitc-OFL.txt)、[Ma Shan Zheng](../game/assets/fonts/mashanzheng-OFL.txt) 均為 SIL Open Font License 1.1。取自 [Google Fonts](https://github.com/google/fonts/tree/main/ofl)，依專案需要保留字元並轉為 WOFF2。授權原文附於遊戲內。
 - Three.js r180 與其擴充模組採 [MIT 授權](../game/vendor/THREE-LICENSE.txt)。Windows 版隨附 [Electron](https://github.com/electron/electron/releases/tag/v45.7.0) 的 LICENSE 與 LICENSES.chromium.html。Steam 平台選配整合採用 [steamworks.js](https://github.com/ceifa/steamworks.js) 0.4.0，獨立版未包入 Steamworks 執行檔。
 - 其餘原創內容未另外授予再發行或商業轉售授權。第三方作品仍按各自授權條款使用。
+
+## 午間點播
+
+芷寧說話和同學的笑聲使用 [Qwen3-TTS VoiceDesign 8-bit](https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-8bit) 離線合成。角色聲線由文字設計，只隨遊戲散布混音後的錄音。
